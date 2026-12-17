@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
+    
+    <title>NIGHT SHIFT</title>
+    <!-- The `react-native-web` recommended style reset: https://necolas.github.io/react-native-web/docs/setup/#root-element -->
+    <style id="expo-reset">
+      /* These styles make the body full-height */
+      html,
+      body {
+        height: 100%;
+      }
+      /* These styles disable body scrolling if you are using <ScrollView> */
+      body {
+        overflow: hidden;
+      }
+      /* These styles make the root element full-height */
+      #root {
+        display: flex;
+        height: 100%;
+        flex: 1;
+      }
+    </style>
+  <link rel="icon" href="/night-shift/favicon.ico"/><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="description" content="A nursing-career game that doubles as TEAS and NCLEX study. A study aid, not medical advice." />
+    <meta name="theme-color" content="#43302A" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="NIGHT SHIFT" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <link rel="manifest" href="/night-shift/manifest.json" />
+    <link rel="apple-touch-icon" href="/night-shift/icons/apple-touch-icon.png" />
+    <style>
+      html, body { background: #43302A; overscroll-behavior: none; }
+      body { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none;
+        -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+    </style>
+    <script>
+      addEventListener('load', () => navigator.serviceWorker?.register('/night-shift/sw.js').catch(console.warn));
+    </script>
+  </head>
+
+  <body>
+    <!-- Use static rendering with Expo Router to support running without JavaScript. -->
+    <noscript> You need to enable JavaScript to run this app. </noscript>
+    <!-- The root element for your Expo app. -->
+    <div id="root"></div>
+  <script src="/night-shift/_expo/static/js/web/__expo-metro-runtime-a75cbb0a3bb0b930e7b6db73a09a7b53.js" defer></script><script src="/night-shift/_expo/static/js/web/__common-b37afe12bb0cc00aa4acd14a957711bd.js" defer></script><script src="/night-shift/_expo/static/js/web/entry-77d1da85073d6f8f836f91f5f5056bd4.js" defer></script>
+</body>
+</html>

@@ -1,7 +1,7 @@
 // Keeps a copy of the game on the phone so it opens with no internet.
 // build-web.mjs fills in the two placeholders. The version comes from the files
 // themselves, so publishing a change is enough for phones to pick it up.
-const CACHE = 'nightshift-c6b9ee49e0af';
+const CACHE = 'nightshift-e3678e379abe';
 const FILES = [
   "./",
   "_expo/static/js/web/__common-b37afe12bb0cc00aa4acd14a957711bd.js",

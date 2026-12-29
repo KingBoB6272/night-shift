@@ -1,5 +1,6 @@
 {
-  "id": "./",
+  "id": "/night-shift/",
+  "launch_handler": { "client_mode": ["focus-existing", "auto"] },
   "name": "NIGHT SHIFT",
   "short_name": "NIGHT SHIFT",
   "description": "A nursing-career game that doubles as TEAS and NCLEX study. A study aid, not medical advice.",
